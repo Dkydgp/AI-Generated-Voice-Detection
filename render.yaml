@@ -9,3 +9,13 @@ services:
         sync: false
       - key: GEMINI_API_KEY
         sync: false
+
+  - type: cron
+    name: keep-alive-pinger
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    schedule: "*/14 * * * *"
+    command: python keep_alive.py
+    envVars:
+      - key: TARGET_URL
+        value: https://ai-generated-voice-detection-rcvd.onrender.com/docs
