@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+python-dotenv
+librosa
+numpy
+soundfile
+google-genai
+python-multipart
+pydantic
+requests

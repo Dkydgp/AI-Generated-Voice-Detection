@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+venv/
+env/
+server_log*.txt
+temp_*.mp3
+models_list.txt
+result.json
+.vscode/
+.idea/
